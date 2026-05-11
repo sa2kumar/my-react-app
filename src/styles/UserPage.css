@@ -1,0 +1,14 @@
+.user-page {
+    text-align: center;
+    padding: 20px;
+}
+
+.user-page h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.user-page p {
+    font-size: 1.2em;
+    color: #555;
+}

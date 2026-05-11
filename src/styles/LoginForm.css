@@ -1,0 +1,76 @@
+/* LoginForm.css - Styles for the LoginForm component */
+
+/* Main login form container with dark theme */
+.login-form {
+    width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    background-color: #2c2c2c; /* Dark gray background */
+    color: #ffffff; /* White text */
+}
+
+/* Form title styling */
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* Form group container for label and input pairs */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* Label styling */
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #cccccc; /* Light gray text */
+}
+
+/* Input field styling */
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #555; /* Medium gray border */
+    border-radius: 4px;
+    background-color: #3a3a3a; /* Slightly lighter gray background */
+    color: #ffffff; /* White text */
+}
+
+/* Focus state for inputs - blue glow effect */
+.form-group input:focus {
+    outline: none;
+    border-color: #007bff; /* Blue border on focus */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Blue glow */
+}
+
+/* Error message styling */
+.error {
+    color: #ff6b6b; /* Red color for errors */
+    font-size: 0.8em;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Submit button styling */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff; /* Blue background */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease; /* Smooth color transition */
+}
+
+/* Button hover state */
+button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
